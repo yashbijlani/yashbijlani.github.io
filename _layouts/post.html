@@ -2,33 +2,12 @@
 layout: default
 ---
 <article class="post">
-  <header class="post-header">
-    <h1>{{ page.title }}</h1>
-    <p class="post-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
-      {%- if page.categories.size > 0 %}
-      &middot; <span class="post-category">{{ page.categories | join: ', ' }}</span>
-      {%- endif %}
-      {%- if page.tags.size > 0 %}
-      &middot; {{ page.tags | join: ', ' }}
-      {%- endif %}
-    </p>
-    {%- if page.description %}
-    <p class="post-lede">{{ page.description }}</p>
-    {%- endif %}
-  </header>
+  <h1 class="post-title">{{ page.title }}</h1>
+  <span class="post-meta">{{ page.date | date: "%b %-d, %Y" }}</span>
 
   <div class="post-content">
     {{ content }}
   </div>
 
-  <aside class="subscribe-card">
-    <h2>Get new posts by email</h2>
-    <p>dotpy posts publish on Substack. Subscribe there to get them in your inbox.</p>
-    <a class="btn-subscribe" href="{{ site.substack_url }}" target="_blank" rel="noopener">Subscribe on Substack &#8599;</a>
-  </aside>
-
-  <nav class="post-nav" aria-label="More posts">
-    <a href="{{ '/' | relative_url }}">&larr; All posts</a>
-  </nav>
+  <p class="rss-subscribe">subscribe <a href="{{ site.substack_url }}">via Substack</a> or <a href="{{ '/feed.xml' | relative_url }}">via RSS</a></p>
 </article>

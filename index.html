@@ -4,31 +4,15 @@ title: dotpy
 permalink: /
 ---
 
-<section class="hero">
-  <h1>dotpy<span class="dot">.</span></h1>
-  <p>{{ site.tagline }} Written by {{ site.author.name }}.</p>
-</section>
-
-<p class="section-label">Latest posts</p>
-{% if site.posts.size == 0 %}
-<p class="empty">Nothing here yet.</p>
-{% else %}
-<ul class="post-list">
-  {% for post in site.posts %}
-  <li class="post-item">
-    <p class="post-meta">
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
-      {%- if post.categories.size > 0 %} &middot; {{ post.categories | join: ', ' }}{% endif %}
-    </p>
-    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
-    {% if post.description %}<p>{{ post.description }}</p>{% endif %}
-  </li>
-  {% endfor %}
-</ul>
-{% endif %}
-
-<aside class="subscribe-card">
-  <h2>Read dotpy by email</h2>
-  <p>New posts go out on Substack. Subscribe once, get them in your inbox.</p>
-  <a class="btn-subscribe" href="{{ site.substack_url }}" target="_blank" rel="noopener">Subscribe on Substack &#8599;</a>
-</aside>
+<div class="home">
+  <h2 class="post-list-heading">Posts</h2>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
+      <h3><a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="rss-subscribe">subscribe <a href="{{ site.substack_url }}">via Substack</a> or <a href="{{ '/feed.xml' | relative_url }}">via RSS</a></p>
+</div>
