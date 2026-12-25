@@ -8,6 +8,7 @@ Live at <https://yashbijlani.github.io>. Newsletter on Substack: `substack_url` 
 Requires Ruby 3+ and Bundler (`gem install bundler` if missing).
 
 ```bash
+bundle config set --local path vendor/bundle   # Arch: system gemdir is read-only
 bundle install
 bundle exec jekyll serve   # http://localhost:4000
 ```
