@@ -6,7 +6,7 @@ baseurl: ""
 author:
   name: Yash Bijlani
 github_username: yashbijlani
-substack_url: https://dotpy.substack.com
+substack_url: https://thedotpy.substack.com
 
 markdown: kramdown
 highlighter: rouge

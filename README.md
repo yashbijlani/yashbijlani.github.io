@@ -32,7 +32,7 @@ Push to `main` — GitHub Actions (`.github/workflows/pages.yml`) builds and dep
 
 ## Substack
 
-Canonical newsletter: <https://dotpy.substack.com> (edit `substack_url` in
-`_config.yml` if the handle differs). The site links out to it from the header,
+Canonical newsletter: <https://thedotpy.substack.com> (`dotpy.substack.com` is a
+dormant 2022 placeholder owned by someone else). The site links out to it from the header,
 footer, homepage, and every post. Publish posts on both, or link a GitHub post
 from the Substack edition.
