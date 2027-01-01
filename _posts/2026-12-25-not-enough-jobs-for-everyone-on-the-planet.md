@@ -38,5 +38,5 @@ I'd say 1-2 years. Creating a fully autonomous business using AI will be far eas
 
 There's also the argument to be made that not everyone is specialized, they can't do those new jobs. Well everyone's got a phd now & the only requirement is basic communication skills & anlysis. The transfer is a piece of cake. Instead of UBI (universal basic income) there will probably be a AI job loss/retraining severance or a UBI but you can choose to earn more if you wanna work. 
 
-These were just a few examples I thought off the top of my head. Reality will be way more insane in ways that our collective imagination can't fathom. I know this sounds like hyper techno-optimism & I know it won't be smoothsailing to get there. There will be a bigger class divide, protests, wars, revolutions, huge reforms, & then paradise. I've seen a bunch of those futures too & im not gonna fucking write about them.
+These were just a few examples I thought off the top of my head. Reality will be way more insane in ways that our collective imagination can't fathom. I know this sounds like hyper techno-optimism & I know it won't be smoothsailing to get there. There will be a bigger class divide, protests, wars, revolutions, huge reforms, & then paradise. I've seen a bunch of those futures too & im not gonna write about them.
 
